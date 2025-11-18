@@ -23,8 +23,10 @@ async def on_message(message):
         await message.channel.send("Geri dönüşüm, çevre kirliliğini azaltan en etkili yöntemlerden biridir; hem doğayı hem de geleceğimizi korur.")
     elif message.content.startswith("Pet şişe kapağını geri dönüştürerek yapabileceğim şeyler nelerdir?"):
         await message.channel.send("Pet şişe kapaklarını geri dönüştürerek süs eşyaları, oyunlar veya kullanışlı eşyalar yapabilirsin. Ayrıca kapakları toplayıp geri dönüşüm kutularına atarak ya da yardım kampanyalarına bağışlayarak çevreye ve insanlara fayda sağlayabilirsin.")
-    elif message.content.startswith("Görüşürüz"):
-           await message.channel.send("BayBayy")
+    elif message.content.startswith("Geri donüşüm nedir peki?):
+        await message.channel.send("Geri dönüşüm, kullanılmış materyallerin işlenip yeniden üretimde kullanılmasıdır.")
+    elif message.content.startswith("Teşekkür ederim bu bilgile ödevim için yeterli.Görüşmek üzere):
+        await message.channel.send("Rica ederim.Umarım ödevinden iyi puan alırsın.İyi günler. ")
     else:
         await message.channel.send(message.content)
 
